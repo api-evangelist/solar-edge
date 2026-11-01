@@ -64,32 +64,189 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SolarEdge Technologies provides a cloud-based Monitoring API that enables web services and third-party applications to access real-time and historical solar production data stored on the SolarEdge monitoring server. The REST API delivers site energy measurements, power flow data, inverter technical telemetry, battery storage status, equipment inventory, and environmental benefit metrics for SolarEdge-connected systems.
+SolarEdge Technologies provides a cloud-based Monitoring API that enables web services and third-party applications to access real-time and historical solar production data stored on the SolarEdge monitoring server. The REST API delivers site energy measurements, power flow data, inverter technical telemetry, battery storage status, equipment inventory, and environmental benefit metrics for SolarEdge-connected systems. Authentication is handled via an API key generated through the SolarEdge monitoring portal, and all requests are made over HTTPS with responses returned in JSON format. The platform supports both site-level and account-level queries, with bulk call options allowing developers to retrieve data across multiple sites in a single request. SolarEdge serves residential, commercial, and utility-scale solar installations globally, making their API central to energy management integrations, home automation platforms, and fleet monitoring solutions.
 
-Authentication is handled via an API key generated through the SolarEdge monitoring portal, and all requests are made over HTTPS with responses returned in JSON format. The platform supports both site-level and account-level queries, with bulk call options allowing developers to retrieve data across multiple sites in a single request.
+**Areas:** Solar · Energy · Monitoring · PV · Inverters · Renewable Energy · IoT · Clean Energy
 
-**Base URL:** `https://monitoringapi.solaredge.com`
+## SolarEdge on APIs.io
 
-**Authentication:** API key via `api_key` URL query parameter
+Everything profiled for SolarEdge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/solar-edge/](https://apis.io/providers/solar-edge/)** — or go straight to one of the APIs or properties below.
 
-**Rate Limits:** 300 requests/day per account token, 300 requests/day per site ID from same IP, max 3 concurrent requests
+### APIs (9)
 
-## Links
+- [SolarEdge Accounts API](https://apis.io/apis/solar-edge/solar-edge-accounts-api/) — Account and sub-account management
+- [SolarEdge Energy API](https://apis.io/apis/solar-edge/solar-edge-energy-api/) — Energy production measurements and time-frame energy
+- [SolarEdge Environmental API](https://apis.io/apis/solar-edge/solar-edge-environmental-api/) — Environmental benefit metrics
+- [SolarEdge Equipment API](https://apis.io/apis/solar-edge/solar-edge-equipment-api/) — Inverters, batteries, meters, sensors, and inventory
+- [SolarEdge Power API](https://apis.io/apis/solar-edge/solar-edge-power-api/) — Power measurements and power flow
+- [SolarEdge Sites API](https://apis.io/apis/solar-edge/solar-edge-sites-api/) — Site list and site-level data
+- [SolarEdge Storage API](https://apis.io/apis/solar-edge/solar-edge-storage-api/) — Battery storage data
+- [SolarEdge Version API](https://apis.io/apis/solar-edge/solar-edge-version-api/) — API version information
+- [SolarEdge Account API](https://apis.io/apis/solar-edge/solar-edge-account-api/) — Account hierarchy.
 
-- **Website:** https://www.solaredge.com
-- **Documentation:** https://knowledge-center.solaredge.com/sites/kc/files/se_monitoring_api.pdf
-- **GitHub Org:** https://github.com/SolarEdgeTech
-- **Blog:** https://www.solaredge.com/us/solaredge-blog
-- **LinkedIn:** https://www.linkedin.com/company/solaredge
-- **X:** https://x.com/SolarEdgePV
+### Published properties
 
-## APIs.json
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-This repository is an [APIs.json](https://apisjson.org) index for SolarEdge, maintained by [API Evangelist](https://apievangelist.com).
+#### MCP servers (1)
 
-- **APIs.json:** [apis.yml](apis.yml)
-- **Plans:** [plans/solar-edge-plans-pricing.yml](plans/solar-edge-plans-pricing.yml)
-- **Rate Limits:** [rate-limits/solar-edge-rate-limits.yml](rate-limits/solar-edge-rate-limits.yml)
-- **FinOps:** [finops/solar-edge-finops.yml](finops/solar-edge-finops.yml)
+Model Context Protocol servers that expose the API to agents.
 
-**Maintainer:** Kin Lane (kin@apievangelist.com)
+- [solaredge-monitoring](https://apis.io/servers/solar-edge/solaredge-monitoring/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Solar Edge Agentic Access](https://apis.io/agentic-access/solar-edge/solar-edge-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [SolarEdge Energy Measurement](https://apis.io/schemas/solar-edge/solar-edge-energy/)
+- [SolarEdge Inverter Telemetry](https://apis.io/schemas/solar-edge/solar-edge-inverter/)
+- [SolarEdge Site](https://apis.io/schemas/solar-edge/solar-edge-site/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Solar Edge Context](https://apis.io/jsonld/solar-edge/solar-edge-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [SolarEdge Monitoring API Vocabulary](https://apis.io/vocabularies/solar-edge/solar-edge-vocabulary/)
+
+#### Examples (5)
+
+Example requests and responses.
+
+- [Solar Edge Energy Example](https://apis.io/examples/solar-edge/solar-edge-energy-example/)
+- [Solar Edge Env Benefits Example](https://apis.io/examples/solar-edge/solar-edge-env-benefits-example/)
+- [Solar Edge Power Flow Example](https://apis.io/examples/solar-edge/solar-edge-power-flow-example/)
+- [Solar Edge Site List Example](https://apis.io/examples/solar-edge/solar-edge-site-list-example/)
+- [Solar Edge Site Overview Example](https://apis.io/examples/solar-edge/solar-edge-site-overview-example/)
+
+#### Collections (9)
+
+Postman and Open Collection request collections.
+
+- [SolarEdge Monitoring Account API](https://apis.io/collections/solar-edge/open-solar-edge-account-api/)
+- [SolarEdge Monitoring Accounts API](https://apis.io/collections/solar-edge/open-solar-edge-accounts-api/)
+- [SolarEdge Monitoring Accounts Energy API](https://apis.io/collections/solar-edge/open-solar-edge-energy-api/)
+- [SolarEdge Monitoring Accounts Environmental API](https://apis.io/collections/solar-edge/open-solar-edge-environmental-api/)
+- [SolarEdge Monitoring Accounts Equipment API](https://apis.io/collections/solar-edge/open-solar-edge-equipment-api/)
+- [SolarEdge Monitoring Accounts Power API](https://apis.io/collections/solar-edge/open-solar-edge-power-api/)
+- [SolarEdge Monitoring Accounts Sites API](https://apis.io/collections/solar-edge/open-solar-edge-sites-api/)
+- [SolarEdge Monitoring Accounts Storage API](https://apis.io/collections/solar-edge/open-solar-edge-storage-api/)
+- [SolarEdge Monitoring Accounts Version API](https://apis.io/collections/solar-edge/open-solar-edge-version-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Solar Edge Monitoring Overlay](https://apis.io/overlays/solar-edge/solar-edge-monitoring-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SolarEdge — jsonschema rules](https://apis.io/rules/solar-edge/solar-edge-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Solar Edge Authentication](https://apis.io/security/solar-edge/solar-edge-authentication/)
+- [Solar Edge Domain Security](https://apis.io/security/solar-edge/solar-edge-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Solar Edge Plans Pricing](https://apis.io/plans/solar-edge/solar-edge-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Solar Edge Rate Limits](https://apis.io/rate-limits/solar-edge/solar-edge-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Solar Edge Finops](https://apis.io/finops/solar-edge/solar-edge-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.solaredge.com)
+- [Documentation](https://knowledge-center.solaredge.com/sites/kc/files/se_monitoring_api.pdf)
+- [API reference](https://api-docs.solaredge.com/)
+- [Pricing](https://www.solaredge.com/us/commercial/developer)
+- [Sign up](https://monitoring.solaredge.com/solaredge-web/p/login)
+- [Support](https://www.solaredge.com/us/service/support)
+- [Blog](https://www.solaredge.com/us/solaredge-blog)
+- [Terms of service](https://www.solaredge.com/us/legal/eula)
+- [Privacy policy](https://www.solaredge.com/us/legal/privacy-policy)
+- [GitHub](https://github.com/SolarEdge)
+
+## API Evangelist rating
+
+**Kin Score 45.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 58.6 |
+| Contract governance | 14.4 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 50.0 |
+
+**Agent readiness 25.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/solar-edge/](https://apis.io/providers/solar-edge/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SolarEdge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/solar-edge/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
