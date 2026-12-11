@@ -98,15 +98,35 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Solar Edge Agentic Access](https://apis.io/agentic-access/solar-edge/solar-edge-agentic-access/)
+- [SolarEdge Agentic Access](https://apis.io/agentic-access/solar-edge/solar-edge-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (23)
 
 The data models the API reads and writes.
 
+- [AccountListResponse](https://apis.io/schemas/solar-edge/solar-edge-account-list-response/)
+- [ApiVersionResponse](https://apis.io/schemas/solar-edge/solar-edge-api-version-response/)
+- [ComponentsListResponse](https://apis.io/schemas/solar-edge/solar-edge-components-list-response/)
+- [CurrentPowerFlowResponse](https://apis.io/schemas/solar-edge/solar-edge-current-power-flow-response/)
+- [DataPeriodResponse](https://apis.io/schemas/solar-edge/solar-edge-data-period-response/)
 - [SolarEdge Energy Measurement](https://apis.io/schemas/solar-edge/solar-edge-energy/)
+- [EnergyDetailsResponse](https://apis.io/schemas/solar-edge/solar-edge-energy-details-response/)
+- [EnergyResponse](https://apis.io/schemas/solar-edge/solar-edge-energy-response/)
+- [EnvironmentalBenefitsResponse](https://apis.io/schemas/solar-edge/solar-edge-environmental-benefits-response/)
+- [EquipmentChangeLogResponse](https://apis.io/schemas/solar-edge/solar-edge-equipment-change-log-response/)
+- [InventoryResponse](https://apis.io/schemas/solar-edge/solar-edge-inventory-response/)
 - [SolarEdge Inverter Telemetry](https://apis.io/schemas/solar-edge/solar-edge-inverter/)
+- [InverterTechnicalDataResponse](https://apis.io/schemas/solar-edge/solar-edge-inverter-technical-data-response/)
+- [MetersResponse](https://apis.io/schemas/solar-edge/solar-edge-meters-response/)
+- [PowerDetailsResponse](https://apis.io/schemas/solar-edge/solar-edge-power-details-response/)
+- [PowerResponse](https://apis.io/schemas/solar-edge/solar-edge-power-response/)
+- [SensorListResponse](https://apis.io/schemas/solar-edge/solar-edge-sensor-list-response/)
 - [SolarEdge Site](https://apis.io/schemas/solar-edge/solar-edge-site/)
+- [SiteDetailsResponse](https://apis.io/schemas/solar-edge/solar-edge-site-details-response/)
+- [SiteListResponse](https://apis.io/schemas/solar-edge/solar-edge-site-list-response/)
+- [SiteOverviewResponse](https://apis.io/schemas/solar-edge/solar-edge-site-overview-response/)
+- [StorageDataResponse](https://apis.io/schemas/solar-edge/solar-edge-storage-data-response/)
+- [SupportedVersionsResponse](https://apis.io/schemas/solar-edge/solar-edge-supported-versions-response/)
 
 #### JSON-LD (1)
 
@@ -124,11 +144,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Solar Edge Energy Example](https://apis.io/examples/solar-edge/solar-edge-energy-example/)
-- [Solar Edge Env Benefits Example](https://apis.io/examples/solar-edge/solar-edge-env-benefits-example/)
-- [Solar Edge Power Flow Example](https://apis.io/examples/solar-edge/solar-edge-power-flow-example/)
-- [Solar Edge Site List Example](https://apis.io/examples/solar-edge/solar-edge-site-list-example/)
-- [Solar Edge Site Overview Example](https://apis.io/examples/solar-edge/solar-edge-site-overview-example/)
+- [SolarEdge Energy Example](https://apis.io/examples/solar-edge/solar-edge-energy-example/)
+- [SolarEdge Env Benefits Example](https://apis.io/examples/solar-edge/solar-edge-env-benefits-example/)
+- [SolarEdge Power Flow Example](https://apis.io/examples/solar-edge/solar-edge-power-flow-example/)
+- [SolarEdge Site List Example](https://apis.io/examples/solar-edge/solar-edge-site-list-example/)
+- [SolarEdge Site Overview Example](https://apis.io/examples/solar-edge/solar-edge-site-overview-example/)
 
 #### Collections (9)
 
@@ -148,38 +168,39 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Solar Edge Monitoring Overlay](https://apis.io/overlays/solar-edge/solar-edge-monitoring-overlay/)
+- [SolarEdge Monitoring Overlay](https://apis.io/overlays/solar-edge/solar-edge-monitoring-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [SolarEdge — jsonschema rules](https://apis.io/rules/solar-edge/solar-edge-jsonschema-spectral-rules/)
+- [SolarEdge API Rules](https://apis.io/rules/solar-edge/solar-edge-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Solar Edge Authentication](https://apis.io/security/solar-edge/solar-edge-authentication/)
-- [Solar Edge Domain Security](https://apis.io/security/solar-edge/solar-edge-domain-security/)
+- [SolarEdge Authentication](https://apis.io/security/solar-edge/solar-edge-authentication/)
+- [SolarEdge Domain Security](https://apis.io/security/solar-edge/solar-edge-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Solar Edge Plans Pricing](https://apis.io/plans/solar-edge/solar-edge-plans-pricing/)
+- [SolarEdge Plans Pricing](https://apis.io/plans/solar-edge/solar-edge-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Solar Edge Rate Limits](https://apis.io/rate-limits/solar-edge/solar-edge-rate-limits/)
+- [SolarEdge Rate Limits](https://apis.io/rate-limits/solar-edge/solar-edge-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Solar Edge Finops](https://apis.io/finops/solar-edge/solar-edge-finops/)
+- [SolarEdge Finops](https://apis.io/finops/solar-edge/solar-edge-finops/)
 
 ## Where to find this API
 
@@ -198,18 +219,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 58.6 |
+| Contract quality | 65.8 |
 | Contract governance | 14.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 50.0 |
+| Access clarity | 40.4 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 34.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,8 +240,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -234,8 +255,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.5** — Energy & Utilities
+**Regulatory alignment 15.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/solar-edge/](https://apis.io/providers/solar-edge/).
 
