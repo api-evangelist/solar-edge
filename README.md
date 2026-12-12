@@ -208,6 +208,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.solaredge.com)
 - [Documentation](https://knowledge-center.solaredge.com/sites/kc/files/se_monitoring_api.pdf)
+- [Getting started](https://api-docs.solaredge.com/docs/developer-platform/3dvsxljtyueo1-getting-started)
 - [API reference](https://api-docs.solaredge.com/)
 - [Pricing](https://www.solaredge.com/us/commercial/developer)
 - [Sign up](https://monitoring.solaredge.com/solaredge-web/p/login)
